@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>pract</title>
+    </head>
+    
+        <body>
+    <button id="increaseBtn">Increase</button>
+    <button id="decreaseBtn">Decrease</button>
+    <button id="resetBtn">Reset</button>
+
+    <p id="counterDisplay">0</p>
+        </body>
+        <script>
+             window.onload= function(){
+                var value=0;
+               
+                var bincrease=document.getElementById("increaseBtn");
+                var bdecrease=document.getElementById("decreaseBtn");
+                   var breset=document.getElementById("resetBtn");
+                   var display=document.getElementById("counterDisplay");
+
+
+
+            bincrease.onclick = function (){
+                value++;
+                display.innerHTML = value;
+            };
+            bdecrease.onclick = function (){
+                value--;
+                display.innerHTML = value;
+            };
+            breset.onclick = function (){
+                value = 0;
+                display.innerHTML = value;
+            };
+
+
+
+
+
+
+               
+                
+
+            };
+        </script>
+</html>
+
+   
